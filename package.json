@@ -1,0 +1,9 @@
+{
+  "name": "waleed-el-sa3aty",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Karim & Rawan wedding invitation",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
